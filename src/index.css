@@ -1,0 +1,18 @@
+/* This file initializes Tailwind CSS and must be 
+    the first file imported by your main JavaScript file (main.jsx). 
+*/
+
+@import "tailwindcss";
+
+/* Ensure smooth theme transitions */
+html {
+  /* Prevents background flicker when switching themes */
+  transition: background-color 0.3s ease;
+  /* Ensures smooth cursor movement */
+  cursor: none;
+}
+
+/* Ensure the body takes up the full minimum height */
+body {
+  min-height: 100vh;
+}
